@@ -32,7 +32,7 @@ The exe is not signed, so Windows may show "Windows protected your PC". Choose *
 | Next table size | in the VR menu | Right grip + right stick | F10 |
 | Pause | Start | Left menu button, or left grip + Y | Esc |
 
-In 1st and 3rd person, VR controllers hold your weapons: point, pull that hand's trigger, or swing blades and fists. All controls are under **MORE**, **CONTROLS** in the launcher.
+In 1st and 3rd person, VR controllers hold your weapons: point at an alien and they fire by themselves. You can also pull that hand's trigger, or swing blades and fists. To fire by trigger only, change "Weapons fire" on the launcher's **HANDS** page. All controls are under **MORE**, **CONTROLS** in the launcher.
 
 3D characters, aliens and weapons can be switched off one by one in the VR menu, page **Picture**, or in the launcher.
 
