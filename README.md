@@ -2,9 +2,7 @@
 
 ![Brotato VR](promo.png)
 
-A VR mod for **Brotato** on Epic Games and Steam. The arena becomes a table in front of you, or as big as a room, and characters, weapons and shots are solid 3D models on it. Or step inside in first person, or float behind your potato in third person. Made by Laffer.
-
-*The picture above is promo art, not a screenshot.*
+A VR mod for **Brotato** on Epic Games and Steam. The arena becomes a table in front of you, or as big as a room, and characters, aliens, weapons and shots are solid 3D models on it. Or step inside in first person, or float behind your potato in third person. Made by Laffer.
 
 ## You need
 - Windows 10/11 and Brotato (made on version 1.2.0.8 from the Epic Games Store)
@@ -15,7 +13,7 @@ A VR mod for **Brotato** on Epic Games and Steam. The arena becomes a table in f
 The **Steam** version should work too, but it has not been tried on a real Steam copy yet.
 
 ## Install
-1. Download `BrotatoVR-0.10.0.zip` from the [latest release](https://github.com/Laffer/BrotatoVR/releases/latest) and unzip it anywhere.
+1. Download `BrotatoVR-1.0.0.zip` from the [latest release](https://github.com/Laffer/BrotatoVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **BrotatoVR.exe** and press **INSTALL**. It finds the game by itself, or lets you choose the folder.
 3. Start SteamVR, put the headset on and press **PLAY IN VR**.
 
@@ -36,7 +34,7 @@ The exe is not signed, so Windows may show "Windows protected your PC". Choose *
 
 In 1st and 3rd person, VR controllers hold your weapons: point, pull that hand's trigger, or swing blades and fists. All controls are under **MORE**, **CONTROLS** in the launcher.
 
-3D aliens are off at first. Switch them on in the VR menu, page **Picture**, or in the launcher.
+3D characters, aliens and weapons can be switched off one by one in the VR menu, page **Picture**, or in the launcher.
 
 ## Problems
 In the launcher, **MORE** and **LOG FILE** opens the log. Describe the problem under [Issues](https://github.com/Laffer/BrotatoVR/issues). The log can contain folder names from your PC, so look through it before you share it.
