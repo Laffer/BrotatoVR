@@ -5,17 +5,15 @@
 A VR mod for **Brotato** on Epic Games and Steam. The arena becomes a table in front of you, or as big as a room, and characters, aliens, weapons and shots are solid 3D models on it. Or step inside in first person, or float behind your potato in third person. Made by Laffer.
 
 ## You need
-- Windows 10/11 and Brotato (made on version 1.2.0.8 from the Epic Games Store)
-- A PC VR headset and SteamVR, or another OpenXR runtime
+- Windows 10/11 and Brotato from Epic Games or Steam (made on version 1.2.0.8)
+- A PC VR headset and SteamVR, or another OpenXR runtime. Tested with SteamVR and VDXR (Virtual Desktop)
 - VR controllers, a gamepad, or keyboard and mouse
 - Optional: bHaptics gear, with the bHaptics Player running
-
-The **Steam** version should work too, but it has not been tried on a real Steam copy yet.
 
 ## Install
 1. Download `BrotatoVR-1.0.0.zip` from the [latest release](https://github.com/Laffer/BrotatoVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **BrotatoVR.exe** and press **INSTALL**. It finds the game by itself, or lets you choose the folder.
-3. Start SteamVR, put the headset on and press **PLAY IN VR**.
+3. Start SteamVR (or connect with Virtual Desktop if you use VDXR), put the headset on and press **PLAY IN VR**.
 
 The exe is not signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**, if you downloaded it from this page.
 
