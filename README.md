@@ -40,7 +40,7 @@ In 1st and 3rd person, VR controllers hold your weapons: point at an alien and t
 In the launcher, **MORE** and **LOG FILE** opens the log. Describe the problem under [Issues](https://github.com/Laffer/BrotatoVR/issues). The log can contain folder names from your PC, so look through it before you share it.
 
 - After a mod error Brotato starts once without any mods, so it is flat. The launcher asks what to do then.
-- The fog of fog waves is not in VR yet, and the red edge when you are hurt shows on the panel only.
+- Fog of war (Caveman, Nightmare) is not shown in VR, so you see the whole arena. The red edge when you are hurt shows on the panel only.
 - Laser beams, trees and a few aliens stay flat pictures.
 - OpenXR-MotionCompensation is left out for Brotato: it does not support this kind of game and crashes it.
 
