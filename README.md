@@ -2,7 +2,7 @@
 
 ![Brotato VR](promo.png)
 
-A VR mod for **Brotato** on Epic Games and Steam. The arena becomes a table in front of you, or as big as a room, and characters, aliens, weapons and shots are solid 3D models on it. Or step inside in first person, or float behind your potato in third person. Made by Laffer.
+A VR mod for **Brotato** on Epic Games and Steam, with a test version for [Pico 4 and Quest](#on-a-pico-4-or-quest-without-a-pc-test-version). The arena becomes a table in front of you, or as big as a room, and characters, aliens, weapons and shots are solid 3D models on it. Or step inside in first person, or float behind your potato in third person. Made by Laffer.
 
 ## You need
 - Windows 10/11 and Brotato from Epic Games or Steam (made on version 1.2.0.8)
@@ -19,6 +19,20 @@ The exe is not signed, so Windows may show "Windows protected your PC". Choose *
 
 **Update:** run the new version's exe and press **UPDATE**. Your settings are kept.
 **Remove:** **MORE**, then **UNINSTALL** in the same exe. The game's own files are not changed.
+
+## On a Pico 4 or Quest, without a PC (test version)
+There is a test version that runs on the headset itself: **Brotato VR for Quest and Pico**, on the [Releases](https://github.com/Laffer/BrotatoVR/releases) page, marked *Pre-release*.
+
+It uses your own PC copy of Brotato, from Epic Games or Steam. The download contains no game files: the installer copies the game from your PC to the headset. Nothing in the PC game is changed.
+
+You need a Pico 4 or a Quest (2, Pro, 3 or 3S), Brotato installed on a Windows PC, and a USB cable.
+1. Download the `BrotatoVR-Quest-Pico` zip, unzip it and run **BrotatoVR-Headset-Setup.exe**. **HOW TO** in it shows how to switch on USB debugging on the headset.
+2. Connect the headset and press **INSTALL**. After that the game starts on the headset, without the PC.
+
+Good to know:
+- Played on a Pico 4. It has not been tried on a Quest yet, and not with the Steam version of the game. The installer asks before it goes on there.
+- DLC does not work on the headset, and your progress on the PC does not come along. The headset has its own save, which the installer can back up.
+- If something goes wrong, please report it with the zip from **SAVE LOGS**.
 
 ## In the game
 | | Gamepad | VR controllers | Keyboard |
