@@ -26,8 +26,10 @@ There is a test version that runs on the headset itself: **Brotato VR for Quest 
 It uses your own PC copy of Brotato, from Epic Games or Steam. The download contains no game files: the installer copies the game from your PC to the headset. Nothing in the PC game is changed.
 
 You need a Pico 4 or a Quest (2, Pro, 3 or 3S), Brotato installed on a Windows PC, and a USB cable.
-1. Download the `BrotatoVR-Quest-Pico` zip, unzip it and run **BrotatoVR-Headset-Setup.exe**. **HOW TO** in it shows how to switch on USB debugging on the headset.
+1. Download `BrotatoVR-Quest-Pico-1.1.0.zip` from [version 1.1.0](https://github.com/Laffer/BrotatoVR/releases/tag/quest-pico-v1.1.0), unzip it and run **BrotatoVR-Headset-Setup.exe**. **HOW TO** in it shows how to switch on USB debugging on the headset.
 2. Connect the headset and press **INSTALL**. After that the game starts on the headset, without the PC.
+
+**Without the Windows installer:** there is also an [app that sets itself up on the headset](https://github.com/Laffer/BrotatoVR/releases/tag/quest-pico-v1.1.0-test2). You bring it `Brotato.pck` from your PC copy of the game. This way is new and has not been tried on a headset yet.
 
 Good to know:
 - Played on a Pico 4. It has not been tried on a Quest yet, and not with the Steam version of the game. The installer asks before it goes on there.
