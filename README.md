@@ -11,13 +11,13 @@ A VR mod for **Brotato** on Epic Games, Steam and GOG, with a test version for [
 - Optional: bHaptics gear, with the bHaptics Player running
 
 ## Install
-1. Download `BrotatoVR-1.1.0.zip` from the [latest release](https://github.com/Laffer/BrotatoVR/releases/latest) and unzip it anywhere.
+1. Download `BrotatoVR-1.1.1.zip` from the [latest release](https://github.com/Laffer/BrotatoVR/releases/latest) and unzip it anywhere.
 2. Close the game, run **BrotatoVR.exe** and press **INSTALL**. It finds the game by itself, or lets you choose the folder.
 3. Start SteamVR (or connect with Virtual Desktop if you use VDXR), put the headset on and press **PLAY IN VR**.
 
 The exe is not signed, so Windows may show "Windows protected your PC". Choose **More info**, then **Run anyway**, if you downloaded it from this page.
 
-**Update:** run the new version's exe and press **UPDATE**. Your settings are kept.
+**Update:** run the new version's exe and press **UPDATE**. Your settings are kept. From v1.1.1 on the launcher finds new versions by itself: press **UPDATE TO ...** and it does the rest. To look, it asks GitHub at each start; you can switch that off.
 **Remove:** **MORE**, then **UNINSTALL** in the same exe. The game's own files are not changed.
 
 ## On a Pico 4 or Quest, without a PC (test version)
